@@ -7,9 +7,10 @@ from app.services.qdrant import qdrant_service
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    # Startup: Load model and init DB
+    # Startup: Load models and init DB
     print("Startup: Initializing resources...")
-    model_manager.get_model()  # Preload model
+    model_manager.get_image_model()  # Preload Image Model
+    model_manager.get_text_model()   # Preload Text Model
     qdrant_service.init_collection() # Ensure DB exists
     yield
     # Shutdown

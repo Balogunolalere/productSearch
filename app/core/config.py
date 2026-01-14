@@ -15,9 +15,13 @@ class Settings(BaseSettings):
     COLLECTION_NAME: str = 'products'
     
     # Model Settings
+    # Image Model (CLIP)
     MODEL_NAME: str = 'clip-ViT-B-32'
-    DEVICE: str = "cpu"
     VECTOR_SIZE: int = 512
+    
+    # Text Model (FastEmbed - CPU Optimized)
+    TEXT_MODEL_NAME: str = 'BAAI/bge-small-en-v1.5'
+    TEXT_VECTOR_SIZE: int = 384
     
     # Processing
     BATCH_SIZE: int = 50
