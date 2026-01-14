@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+env/
+
+# Data
+product_images/
+local_qdrant_db/
+jumia_products.json
+
+# Logs
+logs/
+*.log
+
